@@ -1,3 +1,15 @@
+# [2.0.0](https://github.com/posthtml/posthtml-expressions/compare/v1.11.4...v2.0.0) (2026-12-23)
+
+
+* feat!: support PostHTML 1.0 ([3aed60d](https://github.com/posthtml/posthtml-expressions/commit/3aed60dc7736541463e178ddaec4d7a49b1e6fb2))
+
+
+### BREAKING CHANGES
+
+* the plugin requires Node.js ^20.19.0 || >=22.12.0 and PostHTML 1.0. PostHTML 0.x and Node.js below 20 are no longer supported.
+
+
+
 ## [1.11.4](https://github.com/posthtml/posthtml-expressions/compare/v1.11.3...v1.11.4) (2024-07-25)
 
 

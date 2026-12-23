@@ -1,6 +1,6 @@
 {
   "name": "posthtml-expressions",
-  "version": "1.11.4",
+  "version": "2.0.0",
   "description": "Expressions Plugin for PostHTML",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
