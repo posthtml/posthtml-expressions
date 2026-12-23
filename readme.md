@@ -16,6 +16,8 @@
 npm i -D posthtml-expressions
 ```
 
+Requires Node.js `^20.19.0 || >=22.12.0`. PostHTML 1.0 is installed together with the plugin.
+
 <h2 align="center">Usage</h2>
 
 ```js
